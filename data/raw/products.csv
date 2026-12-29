@@ -1,0 +1,11 @@
+product_id,product_name,category,brand,unit_price,cost_price
+P001,Laptop,Electronics,Dell,55000,42000
+P002,Smartphone,Electronics,Samsung,25000,18000
+P003,T-Shirt,Clothing,Nike,1200,600
+P004,Office Chair,Furniture,Ikea,7500,5000
+P005,Headphones,Electronics,Boat,2500,1200
+P006,Running Shoes,Footwear,Adidas,4500,2500
+P007,Backpack,Accessories,Wildcraft,1800,900
+P008,Smart Watch,Electronics,Noise,3500,1800
+P009,Jeans,Clothing,Levis,2800,1500
+P010,Study Table,Furniture,UrbanLadder,9000,6200

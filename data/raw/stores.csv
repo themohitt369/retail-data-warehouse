@@ -1,0 +1,6 @@
+store_id,store_name,city,state,country,store_type
+S001,Delhi Central Store,Delhi,Delhi,India,Flagship
+S002,Jaipur Mall Store,Jaipur,Rajasthan,India,Mall
+S003,Lucknow City Store,Lucknow,Uttar Pradesh,India,Standard
+S004,Bhopal Retail Store,Bhopal,Madhya Pradesh,India,Standard
+S005,Mumbai Central Store,Mumbai,Maharashtra,India,Flagship
